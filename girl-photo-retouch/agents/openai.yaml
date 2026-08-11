@@ -1,0 +1,4 @@
+interface:
+  display_name: "Girl Photo Retouch"
+  short_description: "Polished girl portraits, travel photos, food, and light type"
+  default_prompt: "Use $girl-photo-retouch to retouch this girl travel photo with natural, polished, identity-preserving results."
