@@ -6,11 +6,16 @@ Use this checklist before returning any result.
 
 - Identity is recognizable and stable.
 - Face shape, body proportions, pose, hair silhouette, clothing, and accessories still match the source unless the user asked otherwise.
+- Five features remain recognizable: eye spacing/eyelid fold, nose bridge/nostrils, lip shape, brows, and expression are refined rather than replaced.
+- Head-to-body ratio, shoulder line, waist, limbs, joints, and hands remain anatomically plausible and consistent with the source.
+- If the request asks for a more beautiful girl-photo result, the face/head/body pass is visibly stronger than a plain filter: eyes, facial planes, head/neck/shoulder triangle, posture, and body lines look refined but still believable.
 - Architecture, horizon, walls, railings, windows, trees, sea edges, and other structural lines are not bent or melted.
 - Skin is polished, not plastic.
 - Background blur is not so strong that it breaks the scene truth.
 - Text is tiny, legible, and secondary.
+- Any collage/decorative elements are intentional, inside safe areas, and do not collide with the subject. Portrait decor stays away from face/body lines; food decor may be denser but should remain organized.
 - Food still looks like the same dish.
+- Food collage labels, arrows, outlines, and stickers relate to the visible dishes or restaurant scene; they do not cover key ingredients or invent new menu items.
 
 ## Visual checks
 

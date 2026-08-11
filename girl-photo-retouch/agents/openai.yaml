@@ -1,4 +1,4 @@
 interface:
   display_name: "Girl Photo Retouch"
-  short_description: "Polished girl portraits, travel photos, food, and light type"
-  default_prompt: "Use $girl-photo-retouch to retouch this girl travel photo with natural, polished, identity-preserving results."
+  short_description: "Sweet beauty retouch, prettier proportions, cute portrait and food collage accents"
+  default_prompt: "Use $girl-photo-retouch for a localized sweet-girl beauty retouch: refine five features, head/neck/shoulder balance, body contours, and scene truth while preserving identity and scenery, then add cute scrapbook accents or a Xiaohongshu-style food collage if suitable."

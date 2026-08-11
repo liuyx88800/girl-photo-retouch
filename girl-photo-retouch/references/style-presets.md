@@ -1,6 +1,6 @@
 # Style presets
 
-Choose one preset as the anchor. Values are directional, not a rigid recipe.
+Choose one preset as the anchor. Values are directional, not a rigid recipe. Presets are the finishing layer after localized face, head, posture, body, skin, hair, clothing, scene, and food work. Do not treat a preset, LUT, color grade, glow, grain, or contrast adjustment as a complete retouch.
 
 ## Clean daylight lifestyle
 
@@ -31,3 +31,7 @@ Use the same global look as the person image, then add a small local boost to fo
 Use one short line (roughly 2–8 words) or a tiny date/location. Place in empty space, use a simple sans or restrained handwritten style, and keep opacity/contrast below the subject's visual weight. If the original image has no suitable negative space, skip the text or add only a small corner mark.
 
 For the user's preference, allow minimal cute English, Japanese-inspired rounded lettering, or a restrained Chinese-English pair. Favor tiny white, cream, muted pink, or dark charcoal text with one small star, heart, flower, date, or location mark. Never add a large sticker pack or dense scrapbook layout unless explicitly requested.
+
+## Preset handoff rule
+
+When writing an edit prompt, name the preset only after the portrait/body pass. Include one sentence that says the style preset should unify the image after the localized retouch, not replace feature refinement, posture correction, body balancing, or small decorative composition.
