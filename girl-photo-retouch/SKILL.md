@@ -28,6 +28,7 @@ If a photo is supplied with only a short instruction such as "retouch this", tre
 - Read [references/retouch-recipe-engine.md](references/retouch-recipe-engine.md) before editing a portrait or batch. It defines the face/body intensity, scene emphasis, and decoration recipe so outputs do not collapse into one generic filter.
 - Read [references/decoration-library.md](references/decoration-library.md) when the user asks for cute, collage, scrapbook, Japanese-inspired, or small decorative elements.
 - Read [references/food-collage.md](references/food-collage.md) whenever food is visible and the user allows cute decoration, stickers, handwritten text, menu collage, or vlog/plog styling.
+- Read [references/resource-shortlist.md](references/resource-shortlist.md) when you need an actual font or sticker/icon source instead of generating the look from scratch.
 
 ## Required intake
 

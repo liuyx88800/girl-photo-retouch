@@ -20,11 +20,19 @@ Run this pass before applying a global preset. Work with separate masks for face
 
 ## Sweet-girl default
 
-When the user asks for “更美少女”, “醒图感”, “漂亮一点”, or similar, default to medium perceived beautification rather than minimal correction. Use a visible but believable improvement: clearer eyes, cleaner face planes, softer jaw/cheek shadows, smoother head/neck/shoulder ratio, more graceful posture, and neater body lines. Preserve identity and scenery boundaries even at this stronger setting.
+When the user asks for “更美少女”, “醒图感”, “漂亮一点”, or similar, default to medium perceived beautification rather than minimal correction. Use a visible but believable improvement: clearer eyes, cleaner face planes, softer jaw/cheek shadows, a slightly slimmer and cleaner face contour, smoother head/neck/shoulder ratio, more graceful posture, and neater body lines. Preserve identity and scenery boundaries even at this stronger setting.
+
+## Water-shine skin
+
+For the user's reference images, aim for a soft water-shine finish rather than matte skin. Use translucent skin tone, controlled cheek and nose bridge highlight, a faint glossy sheen on the forehead and cheeks, luminous collarbone/shoulder light, and clean bright speculars that still keep pores and texture believable. Avoid greasy shine, waxy skin, and heavy glitter. The result should feel moist, luminous, and fresh, like a polished phone-app portrait after a careful beauty pass.
+
+## Stronger face/body contour
+
+When the user wants a more obvious “after” effect, use a stronger but still truthful contour pass: refine cheekbone-to-jaw transitions, slightly reduce facial width in flattering angles, clarify chin and jawline softness, smooth shoulder slope, and gently improve waist/arm/leg silhouette only where the pose and clothing naturally allow it. Do not create a doll face, hollow cheeks, or a body that no longer matches the source.
 
 ## Safety and intensity
 
-Default intensity is light-to-medium (roughly 15–25% perceived change) for the user's girl-photo style. Medium (25–35%) is allowed for close beauty portraits, full-body outfit/travel shots, or explicit “more pretty / more soft-girl” feedback. Stop and preserve the source when a mask touches architecture, railings, horizon, tree branches, patterned clothing, or food edges. Inspect edges at 100% and compare the eyes, nose, mouth, hands, head/neck/shoulder triangle, and garment seams against the source.
+Default intensity is light-to-medium (roughly 15–25% perceived change) for the user's girl-photo style. Medium (25–35%) is allowed for close beauty portraits, full-body outfit/travel shots, or explicit “more pretty / more soft-girl” feedback. Stop and preserve the source when a mask touches architecture, railings, horizon, tree branches, patterned clothing, or food edges. Inspect edges at 100% and compare the eyes, nose, mouth, hands, head/neck/shoulder triangle, garment seams, highlight rolloff, and waist/hip silhouette against the source.
 
 ## Prompt language
 

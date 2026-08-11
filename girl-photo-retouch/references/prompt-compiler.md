@@ -30,7 +30,7 @@ First perform a localized, masked portrait retouch, not a filter-only treatment:
 
 Then improve the scene: [open shadows/recover sky/protect highlights/freshen foliage/water/stone/room tones/food texture]. If food is visible, make it appetizing with local warmth, texture, and separation while preserving ingredients, portion, and plating.
 
-Apply [preset/style name] only as the final color and texture finish: [brief preset traits]. Add [text/decor], if suitable. For portraits, use cute handwritten words, stars, hearts, bows, dotted frames, paper tape, or small stickers without covering face/body lines. For food-led images, use a Xiaohongshu food-plog collage layer: white dotted dish outlines, arrows, tasting notes, menu/checklist/paper labels, tiny hearts/stars/sparkles, and a playful title when space allows. Place decor intentionally and never cover the face, body lines, key food ingredients, or important scenery.
+Apply [preset/style name] only as the final color and texture finish: [brief preset traits]. Add [text/decor], if suitable. For portraits, use cute handwritten words, stars, hearts, bows, dotted frames, paper tape, or small stickers without covering face/body lines. For food-led images, do not simply annotate the original photo. Create a Xiaohongshu food-plog collage by extracting selected dishes as cutout stickers, selectively omitting clutter, rotating and rearranging them on a warm paper/menu or softened-photo background, using sparse/dense rhythm, irregular or broken thin outlines, slim arrows, thin fresh handwritten tasting notes, tiny hearts/stars/sparkles, and small paper labels. Place decor intentionally and never cover the face, body lines, key food ingredients, or important scenery.
 
 Return a realistic polished image that feels hand-retouched in a social app, with visible localized beauty work plus a coherent finish.
 
@@ -38,7 +38,7 @@ Return a realistic polished image that feels hand-retouched in a social app, wit
 
 Use this only when the image tool needs a shorter prompt:
 
-Retouch this image for [platform] in [preset/style]. Preserve identity, expression, pose, clothing, marks, and all scenery/food geometry. Before color, do a localized masked beauty pass: sweet-girl face contour, eyes/brows/nose/lips polish, head/neck/shoulder and head-to-body balance, graceful posture, truthful body/clothing line refinement, skin tone cleanup, hair tidy. Keep anatomy and background straight; no global liquify, no new person, no filter-only result. Then improve [scene/food/color goals]. Add cute scrapbook decor if suitable; for food, use white dotted outlines, arrows, handwritten notes, stickers, and menu/plog collage. Output a realistic hand-retouched social-media photo.
+Retouch this image for [platform] in [preset/style]. Preserve identity, expression, pose, clothing, marks, and all scenery/food geometry. Before color, do a localized masked beauty pass: sweet-girl face contour, eyes/brows/nose/lips polish, head/neck/shoulder and head-to-body balance, graceful posture, truthful body/clothing line refinement, skin tone cleanup, hair tidy. Keep anatomy and background straight; no global liquify, no new person, no filter-only result. Then improve [scene/food/color goals]. Add cute scrapbook decor if suitable; for food, extract selected dishes, omit clutter, rearrange as sticker/menu collage, use fine dotted outlines, slim arrows, thin handwritten notes, and varied sparse/dense layout. Output a realistic hand-retouched social-media photo.
 
 ## Negative constraints
 
@@ -58,6 +58,9 @@ Add short negatives when needed:
 - do not add large sticker packs
 - do not cover the face, hands, waistline, neckline, food, or scenic focal point with decor
 - do not make food collage random, unreadable, or unrelated to the dish
+- do not merely draw labels on top of the untouched original food photo
+- do not use one thick identical font across all food notes
+- do not fill every empty space; preserve sparse areas
 - do not change food ingredients or plating
 
 ## Self-check before sending

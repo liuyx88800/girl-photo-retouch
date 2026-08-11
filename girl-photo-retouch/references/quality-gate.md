@@ -16,6 +16,9 @@ Use this checklist before returning any result.
 - Any collage/decorative elements are intentional, inside safe areas, and do not collide with the subject. Portrait decor stays away from face/body lines; food decor may be denser but should remain organized.
 - Food still looks like the same dish.
 - Food collage labels, arrows, outlines, and stickers relate to the visible dishes or restaurant scene; they do not cover key ingredients or invent new menu items.
+- Food collage uses creative extraction, selective omission, rotation, and rearrangement when requested; it should not look like the original photo with labels simply drawn on top.
+- Food typography has variation and lightness: no single thick repeated font across every label, and the layout has both sparse and dense areas.
+- Outlines, tape, and border shapes are allowed to be slightly imperfect, broken, or asymmetrical.
 
 ## Visual checks
 

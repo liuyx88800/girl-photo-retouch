@@ -1,4 +1,4 @@
 interface:
   display_name: "Girl Photo Retouch"
-  short_description: "Sweet beauty retouch, prettier proportions, cute portrait and food collage accents"
-  default_prompt: "Use $girl-photo-retouch for a localized sweet-girl beauty retouch: refine five features, head/neck/shoulder balance, body contours, and scene truth while preserving identity and scenery, then add cute scrapbook accents or a Xiaohongshu-style food collage if suitable."
+  short_description: "Sweet beauty retouch, water-shine skin, cute portrait and food collage accents"
+  default_prompt: "Use $girl-photo-retouch for a localized sweet-girl beauty retouch: refine five features, head/neck/shoulder balance, body contours, and water-shine skin while preserving identity and scenery, then add cute scrapbook accents or a Xiaohongshu-style cutout food collage if suitable."
